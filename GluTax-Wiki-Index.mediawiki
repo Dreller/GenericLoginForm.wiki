@@ -1,4 +1,4 @@
-Welcome to the GenericLoginForm wiki!
+Welcome to the GluTax Wiki !  Here, you will find everything for a perfect control and understanding of the project.
 
 == Setup ==
 :[[Initial setup]]
@@ -6,6 +6,7 @@ Welcome to the GenericLoginForm wiki!
 :[[Setup Password Reset]]
 
 == Appearance ==
+:[[Colors]]
 :[[Display a custom page under the form]]
 
 == Security ==
