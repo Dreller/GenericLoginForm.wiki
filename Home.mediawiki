@@ -1,4 +1,12 @@
 Welcome to the GenericLoginForm wiki!
 
+== Setup ==
+[[Initial setup]]
+[[Setup Registration]]
+[[Setup Password Reset]]
+
 == Appearance ==
 [[Display a custom page under the form]]
+
+== Security ==
+[[Exclude from $_SESSION variable]]
