@@ -1,4 +1,4 @@
 Welcome to the GenericLoginForm wiki!
 
-## Appearance
+== Appearance ==
 [[Display a custom page under the form]]
